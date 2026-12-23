@@ -8,6 +8,8 @@
 
 ## What is Vicious Download Manager?
 
+Since version 2.0 it is written in Rust, which makes the app and its installer much smaller and lighter.
+
 It is a Windows desktop app (also called a download accelerator) that takes over the downloads of your browser and finishes them faster and more reliably: big files are fetched over many connections at once, interrupted downloads continue where they stopped, and everything is kept in one list with queues, schedules and speed limits.
 
 ## Features
