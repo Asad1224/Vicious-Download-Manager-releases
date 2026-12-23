@@ -203,17 +203,17 @@
       <p class="sub">These are real windows of the app, with sample downloads.</p>
       <div class="tabs" role="tablist" aria-label="Screenshots">
         <button class="tab" role="tab" aria-selected="true" data-i="0">Downloads</button>
-        <button class="tab" role="tab" aria-selected="false" data-i="1">Speed monitor</button>
+        <button class="tab" role="tab" aria-selected="false" data-i="1">Speed graph</button>
         <button class="tab" role="tab" aria-selected="false" data-i="2">Link Grabber</button>
         <button class="tab" role="tab" aria-selected="false" data-i="3">Video and audio</button>
         <button class="tab" role="tab" aria-selected="false" data-i="4">Torrents</button>
       </div>
       <div class="stage">
-        <figure class="shot on" style="margin:0"><img src="assets/downloads.jpg" width="1800" height="882" alt="The Downloads list with running and finished downloads, speed, time left and categories"><p><b>Every download in one list.</b> Progress, speed and time left, categories that each have their own folder, and a speed limit for a single download when you want one.</p></figure>
-        <figure class="shot" style="margin:0"><img src="assets/speed.jpg" width="1800" height="1112" loading="lazy" alt="The Speed Monitor showing bandwidth and the parallel parts of each download"><p><b>See your speed live.</b> The speed monitor shows your bandwidth as it happens and what each running download is using.</p></figure>
-        <figure class="shot" style="margin:0"><img src="assets/grabber.jpg" width="1800" height="776" loading="lazy" alt="The Link Grabber with a package of five links, their sizes and online status"><p><b>Paste links, get a checked list.</b> Sizes and availability are looked up for you, links are grouped into packages, and a whole batch can go to one folder you pick.</p></figure>
-        <figure class="shot narrow" style="margin:0"><img src="assets/add-video.jpg" width="1320" height="886" loading="lazy" alt="The Download File Info window for a video page, with its name, folder and size"><p><b>Videos and audio from many websites.</b> Paste a video page and the name, size and folder are filled in. Choose the quality, or audio only, then press Start.</p></figure>
-        <figure class="shot" style="margin:0"><img src="assets/torrents.jpg" width="1800" height="379" loading="lazy" alt="The Torrents list with progress, speed, seeds, peers and ratio"><p><b>A torrent client built in.</b> Magnet links and .torrent files, with seeds, peers, speed and share ratio at a glance. You pick which files to fetch, and can change that while it runs.</p></figure>
+        <figure class="shot on" style="margin:0"><img src="assets/downloads.jpg" width="1180" height="620" alt="The Downloads list with running and finished downloads, speed, time left and categories"><p><b>Every download in one list.</b> Progress, speed and time left, categories that each have their own folder, and a speed limit for a single download when you want one.</p></figure>
+        <figure class="shot" style="margin:0"><img src="assets/speed.jpg" width="1180" height="620" loading="lazy" alt="The speed graph showing the download speed over the last minute"><p><b>See your speed live.</b> The speed graph shows how fast you have been downloading over the last minute.</p></figure>
+        <figure class="shot" style="margin:0"><img src="assets/grabber.jpg" width="1180" height="620" loading="lazy" alt="The Link Grabber with a package of five links, their sizes and online status"><p><b>Paste links, get a checked list.</b> Sizes and availability are looked up for you, you can filter them by type and site, and a whole batch can go to one folder.</p></figure>
+        <figure class="shot" style="margin:0"><img src="assets/add-video.jpg" width="1180" height="620" loading="lazy" alt="The Download File Info window for a video page, with its name, folder and size"><p><b>Videos and audio from many websites.</b> Paste a video page and the name, size and folder are filled in. Choose the quality, or audio only, then press Start.</p></figure>
+        <figure class="shot" style="margin:0"><img src="assets/torrents.jpg" width="1180" height="620" loading="lazy" alt="The Torrents list with progress, speed, seeds, peers and ratio"><p><b>A torrent client built in.</b> Magnet links and .torrent files, with seeds, peers, speed and share ratio at a glance. You pick which files to fetch, and can change that while it runs.</p></figure>
       </div>
     </div>
   </section>
@@ -245,8 +245,8 @@
           <h3>Link Grabber</h3><span class="tag">many links, one click</span>
           <ul>
             <li>Paste text, playlist addresses, or scan a web page to collect links.</li>
-            <li>Group them into packages, filter by site, file type and availability.</li>
-            <li>Download a batch into one folder, with a sub-folder named after the package.</li>
+            <li>Filter by site, file type and availability, and pick the video quality.</li>
+            <li>Download a batch into one folder, with a folder name suggested for you.</li>
             <li>Links sent by websites (Click'n'Load) arrive here too.</li>
           </ul>
         </article>
@@ -288,7 +288,7 @@
       <p class="sub">The browser extension is optional: the app works on its own too.</p>
       <div class="steps">
         <div class="step"><h3>Install the app</h3><p>Download ViciousDM-Setup from the latest release and run it. It updates itself from then on.</p></div>
-        <div class="step"><h3>Add the extension</h3><p>Use the Install button in Settings, Browser Integration, or load the extension folder on your browser's extensions page.</p></div>
+        <div class="step"><h3>Add the extension</h3><p>In Options, Browser, open your browser's extensions page and the extension folder, then load it there.</p></div>
         <div class="step"><h3>Download</h3><p>Click a download link in the browser, press the button on a video, or paste an address into the app.</p></div>
       </div>
     </div>
@@ -323,8 +323,8 @@
       <details><summary>Is it free?</summary><p>Yes, it is free to download and use.</p></details>
       <details><summary>Which browsers does it work with?</summary><p>Chrome, Edge, Brave and Opera GX, through the included extension. Firefox is not supported yet.</p></details>
       <details><summary>Does it work on Mac or Linux?</summary><p>Not yet. A Mac version is planned.</p></details>
-      <details><summary>How do I update it?</summary><p>The app checks for new versions by itself, and Settings, About lets you update at once. After an update a "what's new" window tells you what changed and whether the browser extension needs updating too.</p></details>
-      <details><summary>Where do I report a problem?</summary><p>Open an issue on <a href="https://github.com/Asad1224/Vicious-Download-Manager-releases/issues">GitHub</a>. Settings has a log of recent warnings and errors with a Copy button, which helps a lot.</p></details>
+      <details><summary>How do I update it?</summary><p>The app checks for new versions by itself, and Options, About lets you update at once. After an update a "what's new" window tells you what changed and whether the browser extension needs updating too.</p></details>
+      <details><summary>Where do I report a problem?</summary><p>Open an issue on <a href="https://github.com/Asad1224/Vicious-Download-Manager-releases/issues">GitHub</a>. Options, Advanced shows a log of recent warnings and errors, which helps a lot.</p></details>
     </div>
   </section>
 </main>

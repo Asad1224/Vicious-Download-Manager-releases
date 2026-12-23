@@ -36,7 +36,7 @@ It is a Windows desktop app (also called a download accelerator) that takes over
 
 ### Link Grabber
 - Paste links, playlist addresses or scan a web page to collect links.
-- Group links into packages, filter by site, file type and availability, and download them together into a folder of your choice.
+- Filter by site, file type and availability, pick the video quality, and download them together into one folder.
 - Links sent by websites (Click'n'Load) arrive in the Link Grabber.
 
 ### Browser extension
@@ -45,20 +45,19 @@ It is a Windows desktop app (also called a download accelerator) that takes over
 - Download button on web video players, with a choice of quality.
 - Right-click menu on links, images and videos.
 - Excluded Sites: list websites the app should leave alone.
-- Settings > Browser Integration shows the status of the extension in each browser and helps install or update it.
+- Options > Browser shows the status of the extension in each browser and helps install or update it.
 
 ### Everything else
 - System tray with quick pause and resume, start with Windows, notifications and small pop-up windows for progress and completion.
-- Filter and search the download list, previews for finished images and videos, drag and drop of links and .torrent files.
-- Deleted files go to the Recycle Bin.
+- Filter and search the download list, resize its columns, and drop .torrent files on the window.
 - Export and import of settings, queues and the download list.
-- Several themes and accent colours.
+- Light and dark themes, and four text sizes.
 - Updates itself, and shows what is new after every update.
 
 ## Installation
 
 1. Download **ViciousDM-Setup** from the [latest release](https://github.com/Asad1224/Vicious-Download-Manager-releases/releases/latest) and run it.
-2. To use the browser extension, download the extension zip from the same release (or use the Install button in Settings > Browser Integration), turn on Developer mode on the browser's extensions page, and load the extension folder.
+2. To use the browser extension, download the extension zip from the same release (Options > Browser opens both the extensions page and the extension folder), turn on Developer mode on the browser's extensions page, and load the extension folder.
 
 ## Frequently asked questions
 
@@ -68,9 +67,9 @@ It is a Windows desktop app (also called a download accelerator) that takes over
 
 **Does it work on Mac or Linux?** Not yet. A Mac version is planned.
 
-**How do I update?** The app checks for new versions by itself; Settings > About shows the state and lets you update at once.
+**How do I update?** The app checks for new versions by itself; Options > About shows the state and lets you update at once.
 
-**Where do I report a problem?** Open an issue in this repository. Settings has a log of recent warnings and errors with a Copy button, which helps a lot.
+**Where do I report a problem?** Open an issue in this repository. Options > Advanced shows a log of recent warnings and errors, which helps a lot.
 
 ---
 
